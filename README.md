@@ -1,4 +1,3 @@
-## Overview
 
 Eventix is a fraud-proof smart contract system for event ticketing built on the Stacks blockchain using Clarity. The system prevents ticket fraud, scalping, and counterfeiting by leveraging blockchain technology to create verifiable, non-transferable or controlled-transfer event tickets.
 
